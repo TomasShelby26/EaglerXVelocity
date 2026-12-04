@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "uuid": "ea07fd0d-47d2-34f4-93ff-a56eb8fa185d",
+    "name": "Mr.Beast",
+    "created": "2026-11-29 16:21:37 +0000",
+    "source": "tom_shelby",
+    "expires": "forever",
+    "reason": "Banned by an operator."
+  },
+  {
+    "uuid": "6b08b709-a911-3d59-ac4d-ce2b5e722a9f",
+    "name": "MrBeast",
+    "created": "2026-11-29 16:23:32 +0000",
+    "source": "tom_shelby",
+    "expires": "forever",
+    "reason": "Banned by an operator."
+  }
+]

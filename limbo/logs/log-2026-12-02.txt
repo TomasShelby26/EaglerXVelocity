@@ -1,0 +1,80 @@
+17:15:26.484 INFO  Limbo -- Starting server...
+17:15:27.396 INFO  Limbo -- Server started on localhost/127.0.0.1:65535
+17:16:25.272 INFO  Limbo -- Player tom_shelby connected (/127.0.0.1:47004) [V1_8]
+17:16:52.401 ERROR Limbo -- Unhandled exception: 
+io.netty.channel.unix.Errors$NativeIoException: recvAddress(..) failed: Connection reset by peer
+17:16:52.414 INFO  Limbo -- Player tom_shelby disconnected
+17:16:52.650 INFO  Limbo -- Player hum connected (/127.0.0.1:60524) [V1_8]
+17:17:04.989 INFO  Limbo -- Player EaglVool3016t connected (/127.0.0.1:50742) [V1_8]
+17:17:30.418 INFO  Limbo -- Player EaglVool3016t disconnected
+17:17:34.696 INFO  Limbo -- Player EaglVool3016t connected (/127.0.0.1:48274) [V1_8]
+17:18:18.744 INFO  Limbo -- Player EaglVool3016t disconnected
+17:18:20.937 INFO  Limbo -- Player hum disconnected
+17:18:23.832 INFO  Limbo -- Player EaglVool3016t connected (/127.0.0.1:58004) [V1_8]
+17:18:38.013 INFO  Limbo -- Player hum connected (/127.0.0.1:41430) [V1_8]
+17:18:57.746 INFO  Limbo -- Player EaglVool3016t disconnected
+17:19:19.856 INFO  Limbo -- Player hum disconnected
+17:19:44.752 INFO  Limbo -- Player hum connected (/127.0.0.1:50008) [V1_8]
+17:20:13.319 INFO  Limbo -- Player hum disconnected
+17:21:15.933 INFO  Limbo -- Player YeeYeeg1543 connected (/127.0.0.1:48088) [V1_8]
+17:21:19.457 INFO  Limbo -- Player hum connected (/127.0.0.1:34352) [V1_8]
+17:21:39.971 INFO  Limbo -- Player hum disconnected
+17:21:59.992 INFO  Limbo -- Player YeeYeeg1543 disconnected
+17:22:09.569 INFO  Limbo -- Player YeeYeeg1543 connected (/127.0.0.1:34894) [V1_8]
+17:22:50.485 INFO  Limbo -- Player YeeYeeg1543 disconnected
+17:22:58.741 INFO  Limbo -- Player eu_nao_sou_eu connected (/127.0.0.1:34580) [V1_8]
+17:23:21.410 INFO  Limbo -- Player eu_nao_sou_eu disconnected
+17:24:01.715 INFO  Limbo -- Player eu_nao_sou_eu connected (/127.0.0.1:46172) [V1_8]
+17:24:42.635 INFO  Limbo -- Player eu_nao_sou_eu disconnected
+17:24:48.596 INFO  Limbo -- Player YeegYeeish3728 connected (/127.0.0.1:47776) [V1_8]
+17:25:19.050 INFO  Limbo -- Player YeegYeeish3728 disconnected
+17:25:21.433 INFO  Limbo -- Player eu_nao_sou_eu connected (/127.0.0.1:42122) [V1_8]
+17:25:27.126 INFO  Limbo -- Player tom_shelby connected (/127.0.0.1:41854) [V1_8]
+17:25:31.984 INFO  Limbo -- Player tom_shelby disconnected
+17:25:32.134 INFO  Limbo -- Player YeegYeeish3728 connected (/127.0.0.1:41862) [V1_8]
+17:26:08.492 INFO  Limbo -- Player eu_nao_sou_eu disconnected
+17:26:20.687 INFO  Limbo -- Player YeegYeeish3728 disconnected
+17:27:18.787 INFO  Limbo -- Player YeegYeeish3728 connected (/127.0.0.1:35496) [V1_8]
+17:27:21.383 INFO  Limbo -- Player YeegYeeish3728 disconnected
+17:29:48.835 INFO  Limbo -- Player tom_shelby connected (/127.0.0.1:42798) [V1_8]
+17:29:54.181 INFO  Limbo -- Player tom_shelby disconnected
+17:30:26.625 INFO  Limbo -- Player tom_shelby connected (/127.0.0.1:50082) [V1_8]
+17:30:31.377 INFO  Limbo -- Player tom_shelby disconnected
+17:30:54.807 INFO  Limbo -- Player EaglVool3016t connected (/127.0.0.1:37578) [V1_8]
+17:31:16.248 INFO  Limbo -- Player EaglVool3016t disconnected
+17:31:23.161 INFO  Limbo -- Player tom_shelby connected (/127.0.0.1:50110) [V1_8]
+17:31:29.530 INFO  Limbo -- Player tom_shelby disconnected
+17:32:54.680 INFO  Limbo -- Player tom_shelby connected (/127.0.0.1:43032) [V1_8]
+17:32:59.379 INFO  Limbo -- Player tom_shelby disconnected
+18:24:52.969 INFO  Limbo -- Starting server...
+18:24:53.586 INFO  Limbo -- Server started on localhost/127.0.0.1:65535
+18:26:12.484 INFO  Limbo -- Player tony_spark connected (/127.0.0.1:50984) [V1_8]
+18:26:28.680 INFO  Limbo -- Player tony_spark disconnected
+18:26:55.809 INFO  Limbo -- Player tom_shelby connected (/127.0.0.1:38206) [V1_8]
+18:27:00.709 INFO  Limbo -- Player tom_shelby disconnected
+18:28:24.116 INFO  Limbo -- Player tom_shelby connected (/127.0.0.1:35546) [V1_8]
+18:28:28.334 INFO  Limbo -- Player tom_shelby disconnected
+18:28:33.251 INFO  Limbo -- Player tom_shelby connected (/127.0.0.1:39742) [V1_8]
+18:28:41.530 INFO  Limbo -- Player tom_shelby disconnected
+18:29:02.950 INFO  Limbo -- Player tomas_shelby connected (/127.0.0.1:47014) [V1_8]
+18:29:11.940 INFO  Limbo -- Player tomas_shelby disconnected
+18:29:15.934 INFO  Limbo -- Player tomas_shelby connected (/127.0.0.1:57542) [V1_8]
+18:29:20.275 INFO  Limbo -- Player tomas_shelby disconnected
+18:29:24.041 INFO  Limbo -- Player tomas_shelby connected (/127.0.0.1:48428) [V1_8]
+18:29:28.666 INFO  Limbo -- Player tomas_shelby disconnected
+18:29:31.990 INFO  Limbo -- Player tomas_shelby connected (/127.0.0.1:56724) [V1_8]
+18:29:36.566 INFO  Limbo -- Player tomas_shelby disconnected
+18:29:39.132 INFO  Limbo -- Player tomas_shelby connected (/127.0.0.1:52760) [V1_8]
+18:29:43.567 INFO  Limbo -- Player tomas_shelby disconnected
+18:29:47.741 INFO  Limbo -- Player tomas_shelby connected (/127.0.0.1:36666) [V1_8]
+18:30:25.633 INFO  Limbo -- Player tomas_shelby disconnected
+18:32:53.089 INFO  Limbo -- Player tom_shelby connected (/127.0.0.1:36678) [V1_8]
+18:32:58.928 INFO  Limbo -- Player tom_shelby disconnected
+18:36:23.242 INFO  Limbo -- Player gxvx connected (/127.0.0.1:57800) [V1_8]
+18:36:34.788 INFO  Limbo -- Player tom_shelby connected (/127.0.0.1:60740) [V1_8]
+18:36:39.726 INFO  Limbo -- Player tom_shelby disconnected
+18:37:07.450 INFO  Limbo -- Player gxvx disconnected
+18:44:41.889 INFO  Limbo -- Player tom_shelby connected (/127.0.0.1:34426) [V1_8]
+18:44:59.941 INFO  Limbo -- Player tom_shelby disconnected
+18:45:03.393 INFO  Limbo -- Player tom_shelby connected (/127.0.0.1:50570) [V1_8]
+18:51:43.777 INFO  Limbo -- Player tom_shelby disconnected

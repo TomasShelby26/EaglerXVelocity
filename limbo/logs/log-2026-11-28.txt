@@ -1,0 +1,16 @@
+18:00:04.160 INFO  Limbo -- Starting server...
+18:00:04.645 INFO  Limbo -- Server started on localhost/127.0.0.1:65535
+18:00:09.437 INFO  Limbo -- Player tom_shelby connected (/127.0.0.1:39686) [V1_8]
+18:00:18.870 INFO  Limbo -- Player tom_shelby disconnected
+18:06:39.609 INFO  Limbo -- Player tom_shelby connected (/127.0.0.1:58924) [V1_8]
+18:06:45.380 INFO  Limbo -- Player tom_shelby disconnected
+18:39:47.691 INFO  Limbo -- Starting server...
+18:39:48.179 INFO  Limbo -- Server started on localhost/127.0.0.1:65535
+18:39:54.647 INFO  Limbo -- Player tom_shelby connected (/127.0.0.1:40832) [V1_8]
+18:40:00.900 INFO  Limbo -- Player tom_shelby disconnected
+18:48:03.271 INFO  Limbo -- Player tom_shelby connected (/127.0.0.1:35390) [V1_8]
+18:48:11.408 INFO  Limbo -- Player tom_shelby disconnected
+19:13:09.595 INFO  Limbo -- Unknown command. Type "help" to get commands list
+19:13:45.047 INFO  Limbo -- Unknown command. Type "help" to get commands list
+19:15:27.182 INFO  Limbo -- Unknown command. Type "help" to get commands list
+19:16:23.226 INFO  Limbo -- Unknown command. Type "help" to get commands list

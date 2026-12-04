@@ -525,10 +525,10 @@ security:
   address-limiter:
     # Sets whether the per-IP account limiter should be used.
     # - This option can prevent fake accounts.
-    enabled: true
+    enabled: false
 
     # Sets the maximum number of records per IP address.
-    limit: 3
+    limit: 50
 
     # Defines the list of IPs that ignore the limitation.
     bypass:
@@ -536,7 +536,8 @@ security:
       - 'localhost'
 
   # Sets the time for a player to authenticate (in seconds).
-  time-to-login: 45
+  time-to-login: 60
+  
 
   # Sets whether high-risk nLogin commands will be disabled in-game.
   # - This option can prevent hacking attacks that remove admin registration.

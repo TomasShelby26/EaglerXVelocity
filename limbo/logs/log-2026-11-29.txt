@@ -1,0 +1,43 @@
+15:54:45.162 INFO  Limbo -- Starting server...
+15:54:45.626 INFO  Limbo -- Server started on localhost/127.0.0.1:65535
+15:54:49.183 INFO  Limbo -- Player tom_shelby connected (/127.0.0.1:52122) [V1_8]
+15:54:55.003 INFO  Limbo -- Player tom_shelby disconnected
+16:09:59.582 INFO  Limbo -- Player tom_shelby connected (/127.0.0.1:54364) [V1_8]
+16:10:05.628 INFO  Limbo -- Player tom_shelby disconnected
+16:16:10.420 INFO  Limbo -- Player tom_shelby connected (/127.0.0.1:49026) [V1_8]
+16:16:15.174 INFO  Limbo -- Player tom_shelby disconnected
+16:23:52.157 INFO  Limbo -- Player MrBeast connected (/127.0.0.1:55414) [V1_8]
+16:24:09.673 INFO  Limbo -- Player MrBeast disconnected
+16:25:14.049 INFO  Limbo -- Player tomas_shelby connected (/127.0.0.1:44608) [V1_8]
+16:25:43.125 INFO  Limbo -- Player tomas_shelby disconnected
+16:25:53.665 INFO  Limbo -- Player tom_shelby connected (/127.0.0.1:36722) [V1_8]
+16:25:58.526 INFO  Limbo -- Player tom_shelby disconnected
+17:19:52.865 INFO  Limbo -- Starting server...
+17:19:53.330 INFO  Limbo -- Server started on localhost/127.0.0.1:65535
+17:20:10.748 INFO  Limbo -- Player Tony_spark connected (/127.0.0.1:39246) [V1_8]
+17:20:54.852 INFO  Limbo -- Player Tony_spark disconnected
+17:20:58.183 INFO  Limbo -- Player Tony_spark connected (/127.0.0.1:60294) [V1_8]
+17:21:32.142 INFO  Limbo -- Player Tony_spark disconnected
+17:21:34.767 INFO  Limbo -- Player Tony_spark connected (/127.0.0.1:39838) [V1_8]
+17:22:00.349 INFO  Limbo -- Player Tony_spark disconnected
+17:22:12.512 INFO  Limbo -- Player Tony_spark26 connected (/127.0.0.1:33052) [V1_8]
+17:22:37.542 INFO  Limbo -- Stopping server...
+17:22:37.543 INFO  Limbo -- Server stopped, Goodbye!
+17:22:37.544 INFO  Limbo -- Player Tony_spark26 disconnected
+17:22:49.190 INFO  Limbo -- Starting server...
+17:22:49.785 INFO  Limbo -- Server started on localhost/127.0.0.1:65535
+17:22:56.510 INFO  Limbo -- Player Tony_spark26 connected (/127.0.0.1:35850) [V1_8]
+17:23:13.851 INFO  Limbo -- Player Tony_spark26 disconnected
+17:23:26.187 INFO  Limbo -- Player Tony_spark26 connected (/127.0.0.1:48124) [V1_8]
+17:23:43.652 INFO  Limbo -- Player Tony_spark26 disconnected
+17:24:05.560 INFO  Limbo -- Player Tony_spark26 connected (/127.0.0.1:58638) [V1_8]
+17:24:08.353 INFO  Limbo -- Player Tony_spark26 disconnected
+17:24:20.098 INFO  Limbo -- Player tom_shelby connected (/127.0.0.1:43584) [V1_8]
+17:24:32.193 INFO  Limbo -- Player tom_shelby disconnected
+17:26:15.124 INFO  Limbo -- Unknown command. Type "help" to get commands list
+17:36:37.411 INFO  Limbo -- Unknown command. Type "help" to get commands list
+17:36:37.411 INFO  Limbo -- Unknown command. Type "help" to get commands list
+17:37:03.737 INFO  Limbo -- Player tom_shelby connected (/127.0.0.1:40000) [V1_8]
+17:37:25.213 INFO  Limbo -- Player tom_shelby disconnected
+17:50:16.729 INFO  Limbo -- Player tom_shelby connected (/127.0.0.1:56714) [V1_8]
+17:50:23.912 INFO  Limbo -- Player tom_shelby disconnected

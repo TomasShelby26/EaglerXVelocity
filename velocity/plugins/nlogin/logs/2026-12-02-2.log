@@ -1,0 +1,56 @@
+[2026/12/02 18:24:43]: §9          __             _       
+[2026/12/02 18:24:43]: §9  _ __   / /  ___   __ _(_)_ __  
+[2026/12/02 18:24:43]: §9 | '_ \ / /  / _ \ / _` | | '_ \ 
+[2026/12/02 18:24:43]: §9 | | | / /__| (_) | (_| | | | | |
+[2026/12/02 18:24:43]: §9 |_| |_\____/\___/ \__, |_|_| |_|
+[2026/12/02 18:24:43]: §9                  |___/            
+[2026/12/02 18:24:43]: §9 By: www.nickuc.com - V 10.3.27
+[2026/12/02 18:24:43]: §9 
+[2026/12/02 18:24:43]: §3[nLogin] [DEBUG] All settings were loaded in 118 ms.
+[2026/12/02 18:24:43]: §3[nLogin] [DEBUG] Loading the messages_en.yml message file...
+[2026/12/02 18:24:43]: §3[nLogin] [DEBUG] All plugin messages were loaded in 46 ms (languageByClient=false).
+[2026/12/02 18:24:43]: §3[nLogin] [DEBUG] All proxy settings were loaded in 5 ms.
+[2026/12/02 18:24:43]: §3[nLogin] [DEBUG] Loading database...
+[2026/12/02 18:24:43]: §3[nLogin] [DEBUG] Starting logger filter...
+[2026/12/02 18:24:48]: 
+[2026/12/02 18:24:48]:  §bThank you so much for choosing nLogin! §4<3
+[2026/12/02 18:24:48]: 
+[2026/12/02 18:24:48]:  §4For your safety, please read the message below:
+[2026/12/02 18:24:48]:   §cNever download nLogin from unknown sources.
+[2026/12/02 18:24:48]:   §cA modified version may contain malicious software.
+[2026/12/02 18:24:48]: 
+[2026/12/02 18:24:48]:  §3Trusted sources:
+[2026/12/02 18:24:48]:   §bwww.nickuc.com
+[2026/12/02 18:24:48]:   §bwww.github.com/nickuc
+[2026/12/02 18:24:48]:   §bOpeNLogin installer (from Spigot or GitHub)
+[2026/12/02 18:24:48]: 
+[2026/12/02 18:24:48]:  §3Official support channels:
+[2026/12/02 18:24:48]:   §bDiscord group: §fwww.nickuc.com/discord
+[2026/12/02 18:24:48]:   §bDocumentation: §fdocs.nickuc.com/nlogin/
+[2026/12/02 18:24:48]:   §bEmail: §fsupport@nickuc.com
+[2026/12/02 18:24:48]:   §bYouTube: §fyoutube.com/nickuc
+[2026/12/02 18:24:48]: 
+[2026/12/02 18:24:48]:  §eTo remove this warning, log in with "nlogin.admin" permission on the server
+[2026/12/02 18:24:48]:  §eand click the "Setup plugin" button to configure your plugin.
+[2026/12/02 18:24:48]: 
+[2026/12/02 18:27:00]: §3[nLogin] [DEBUG] [SQLite] [UPDATE]: "UPDATE `nlogin` SET `last_name` = 'tom_shelby', `unique_id` = 018fd2422cde308288a9b508b38b92c4,  `mojang_id` = null,  `bedrock_id` = null,  `password` = '$2a$10$6elbq9FTAHDYbo31icbceOTxhPaILdACF5d.hKWVbsJw2v2nInTdm', `last_ip` = '0:0:0:0:0:0:0:1%0', `creation_date` = 2026-11-27 19:14:31.508, `last_seen` = 2026-12-02 18:27:00.027, `email` = null, `discord` = null, `settings` = '{"settings":[{"value":"survival","key":"last-server"},{"value":"en","key":"language"}],"version":0}' WHERE `ai` = 1" (applied to [last_ip, last_seen, settings] columns)
+[2026/12/02 18:27:00]: [nLogin] The user tom_shelby has successfully logged in.
+[2026/12/02 18:28:03]: §3[nLogin] [DEBUG] [SQLite] [UPDATE]: "UPDATE `nlogin` SET `last_name` = 'tom_shelby', `unique_id` = 018fd2422cde308288a9b508b38b92c4,  `mojang_id` = null,  `bedrock_id` = null,  `password` = '$2a$10$6elbq9FTAHDYbo31icbceOTxhPaILdACF5d.hKWVbsJw2v2nInTdm', `last_ip` = '0:0:0:0:0:0:0:1%0', `creation_date` = 2026-11-27 19:14:31.508, `last_seen` = 2026-12-02 18:28:03.833, `email` = null, `discord` = null, `settings` = '{"settings":[{"value":"survival","key":"last-server"},{"value":"en","key":"language"}],"version":0}' WHERE `ai` = 1" (applied to [last_seen, settings] columns)
+[2026/12/02 18:28:28]: §3[nLogin] [DEBUG] The tom_shelby (0:0:0:0:0:0:0:1%0) player entered an incorrect password
+[2026/12/02 18:28:40]: §3[nLogin] [DEBUG] [SQLite] [UPDATE]: "UPDATE `nlogin` SET `last_name` = 'tom_shelby', `unique_id` = 018fd2422cde308288a9b508b38b92c4,  `mojang_id` = null,  `bedrock_id` = null,  `password` = '$2a$10$6elbq9FTAHDYbo31icbceOTxhPaILdACF5d.hKWVbsJw2v2nInTdm', `last_ip` = '0:0:0:0:0:0:0:1%0', `creation_date` = 2026-11-27 19:14:31.508, `last_seen` = 2026-12-02 18:28:40.977, `email` = null, `discord` = null, `settings` = '{"settings":[{"value":"survival","key":"last-server"},{"value":"en","key":"language"}],"version":0}' WHERE `ai` = 1" (applied to [last_ip, last_seen, settings] columns)
+[2026/12/02 18:28:40]: [nLogin] The user tom_shelby has successfully logged in.
+[2026/12/02 18:28:48]: §3[nLogin] [DEBUG] [SQLite] [UPDATE]: "UPDATE `nlogin` SET `last_name` = 'tom_shelby', `unique_id` = 018fd2422cde308288a9b508b38b92c4,  `mojang_id` = null,  `bedrock_id` = null,  `password` = '$2a$10$6elbq9FTAHDYbo31icbceOTxhPaILdACF5d.hKWVbsJw2v2nInTdm', `last_ip` = '0:0:0:0:0:0:0:1%0', `creation_date` = 2026-11-27 19:14:31.508, `last_seen` = 2026-12-02 18:28:48.63, `email` = null, `discord` = null, `settings` = '{"settings":[{"value":"survival","key":"last-server"},{"value":"en","key":"language"}],"version":0}' WHERE `ai` = 1" (applied to [last_seen, settings] columns)
+[2026/12/02 18:29:11]: §3[nLogin] [DEBUG] The tomas_shelby (0:0:0:0:0:0:0:1%0) player entered an incorrect password
+[2026/12/02 18:29:20]: §3[nLogin] [DEBUG] The tomas_shelby (0:0:0:0:0:0:0:1%0) player entered an incorrect password
+[2026/12/02 18:29:28]: §3[nLogin] [DEBUG] The tomas_shelby (0:0:0:0:0:0:0:1%0) player entered an incorrect password
+[2026/12/02 18:29:36]: §3[nLogin] [DEBUG] The tomas_shelby (0:0:0:0:0:0:0:1%0) player entered an incorrect password
+[2026/12/02 18:29:43]: §3[nLogin] [DEBUG] The tomas_shelby (0:0:0:0:0:0:0:1%0) player entered an incorrect password
+[2026/12/02 18:32:58]: §3[nLogin] [DEBUG] [SQLite] [UPDATE]: "UPDATE `nlogin` SET `last_name` = 'tom_shelby', `unique_id` = 018fd2422cde308288a9b508b38b92c4,  `mojang_id` = null,  `bedrock_id` = null,  `password` = '$2a$10$6elbq9FTAHDYbo31icbceOTxhPaILdACF5d.hKWVbsJw2v2nInTdm', `last_ip` = '0:0:0:0:0:0:0:1%0', `creation_date` = 2026-11-27 19:14:31.508, `last_seen` = 2026-12-02 18:32:58.406, `email` = null, `discord` = null, `settings` = '{"settings":[{"value":"survival","key":"last-server"},{"value":"en","key":"language"}],"version":0}' WHERE `ai` = 1" (applied to [last_ip, last_seen, settings] columns)
+[2026/12/02 18:32:58]: [nLogin] The user tom_shelby has successfully logged in.
+[2026/12/02 18:36:15]: §3[nLogin] [DEBUG] [SQLite] [UPDATE]: "UPDATE `nlogin` SET `last_name` = 'tom_shelby', `unique_id` = 018fd2422cde308288a9b508b38b92c4,  `mojang_id` = null,  `bedrock_id` = null,  `password` = '$2a$10$6elbq9FTAHDYbo31icbceOTxhPaILdACF5d.hKWVbsJw2v2nInTdm', `last_ip` = '0:0:0:0:0:0:0:1%0', `creation_date` = 2026-11-27 19:14:31.508, `last_seen` = 2026-12-02 18:36:15.653, `email` = null, `discord` = null, `settings` = '{"settings":[{"value":"survival","key":"last-server"},{"value":"en","key":"language"}],"version":0}' WHERE `ai` = 1" (applied to [last_seen, settings] columns)
+[2026/12/02 18:36:39]: §3[nLogin] [DEBUG] [SQLite] [UPDATE]: "UPDATE `nlogin` SET `last_name` = 'tom_shelby', `unique_id` = 018fd2422cde308288a9b508b38b92c4,  `mojang_id` = null,  `bedrock_id` = null,  `password` = '$2a$10$6elbq9FTAHDYbo31icbceOTxhPaILdACF5d.hKWVbsJw2v2nInTdm', `last_ip` = '0:0:0:0:0:0:0:1%0', `creation_date` = 2026-11-27 19:14:31.508, `last_seen` = 2026-12-02 18:36:39.204, `email` = null, `discord` = null, `settings` = '{"settings":[{"value":"survival","key":"last-server"},{"value":"en","key":"language"}],"version":0}' WHERE `ai` = 1" (applied to [last_ip, last_seen, settings] columns)
+[2026/12/02 18:36:39]: [nLogin] The user tom_shelby has successfully logged in.
+[2026/12/02 18:44:59]: §3[nLogin] [DEBUG] [SQLite] [UPDATE]: "UPDATE `nlogin` SET `last_name` = 'tom_shelby', `unique_id` = 018fd2422cde308288a9b508b38b92c4,  `mojang_id` = null,  `bedrock_id` = null,  `password` = '$2a$10$6elbq9FTAHDYbo31icbceOTxhPaILdACF5d.hKWVbsJw2v2nInTdm', `last_ip` = '0:0:0:0:0:0:0:1%0', `creation_date` = 2026-11-27 19:14:31.508, `last_seen` = 2026-12-02 18:44:59.941, `email` = null, `discord` = null, `settings` = '{"settings":[{"value":"lobby","key":"last-server"},{"value":"en","key":"language"}],"version":0}' WHERE `ai` = 1" (applied to [last_seen, settings] columns)
+[2026/12/02 18:45:07]: §3[nLogin] [DEBUG] [SQLite] [UPDATE]: "UPDATE `nlogin` SET `last_name` = 'tom_shelby', `unique_id` = 018fd2422cde308288a9b508b38b92c4,  `mojang_id` = null,  `bedrock_id` = null,  `password` = '$2a$10$6elbq9FTAHDYbo31icbceOTxhPaILdACF5d.hKWVbsJw2v2nInTdm', `last_ip` = '0:0:0:0:0:0:0:1%0', `creation_date` = 2026-11-27 19:14:31.508, `last_seen` = 2026-12-02 18:45:07.91, `email` = null, `discord` = null, `settings` = '{"settings":[{"value":"lobby","key":"last-server"},{"value":"en","key":"language"}],"version":0}' WHERE `ai` = 1" (applied to [last_ip, last_seen, settings] columns)
+[2026/12/02 18:45:07]: [nLogin] The user tom_shelby has successfully logged in.
+[2026/12/02 18:51:43]: §3[nLogin] [DEBUG] [SQLite] [UPDATE]: "UPDATE `nlogin` SET `last_name` = 'tom_shelby', `unique_id` = 018fd2422cde308288a9b508b38b92c4,  `mojang_id` = null,  `bedrock_id` = null,  `password` = '$2a$10$6elbq9FTAHDYbo31icbceOTxhPaILdACF5d.hKWVbsJw2v2nInTdm', `last_ip` = '0:0:0:0:0:0:0:1%0', `creation_date` = 2026-11-27 19:14:31.508, `last_seen` = 2026-12-02 18:51:43.778, `email` = null, `discord` = null, `settings` = '{"settings":[{"value":"lobby","key":"last-server"},{"value":"en","key":"language"}],"version":0}' WHERE `ai` = 1" (applied to [last_seen, settings] columns)
