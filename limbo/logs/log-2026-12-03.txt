@@ -1,2 +1,10 @@
 16:57:21.810 INFO  Limbo -- Starting server...
 16:57:22.337 INFO  Limbo -- Server started on localhost/127.0.0.1:65535
+17:03:51.493 INFO  Limbo -- Player 23091u2u03u12 connected (/127.0.0.1:51780) [V1_8]
+17:04:01.832 INFO  Limbo -- Player 23091u2u03u12 disconnected
+17:09:12.753 INFO  Limbo -- Player 23091u2u03u12 connected (/127.0.0.1:45054) [V1_8]
+17:09:22.658 INFO  Limbo -- Player 23091u2u03u12 disconnected
+17:09:33.127 INFO  Limbo -- Player tom_shelby connected (/127.0.0.1:50592) [V1_8]
+17:09:37.819 INFO  Limbo -- Player tom_shelby disconnected
+17:10:00.508 INFO  Limbo -- Player gxvx connected (/127.0.0.1:50802) [V1_8]
+17:10:07.967 INFO  Limbo -- Player gxvx disconnected

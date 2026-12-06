@@ -6,6 +6,24 @@
     "bypassesPlayerLimit": false
   },
   {
+    "uuid": "ce8bf6da-32b2-3e45-a4a1-2dc37e25b37d",
+    "name": "tony_spark",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  },
+  {
+    "uuid": "331d53ee-be28-3c38-993a-71fa18cd96cc",
+    "name": "eu_nao_sou_eu",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  },
+  {
+    "uuid": "6040382b-d156-3735-a6a9-efac5c1e7d7f",
+    "name": "eu_nao_sou-eu",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  },
+  {
     "uuid": "3c9bb8df-837f-3921-975f-433127e2abb4",
     "name": "tomas_shelby",
     "level": 4,
